@@ -1,0 +1,14 @@
+# Gather on Umbrel. The machine's own network: UPnP and the game servers' ports need it, so
+# Umbrel opens the panel (plain HTTP, port 7780) directly and adds its HTTPS in front.
+version: "3.7"
+
+services:
+  gather:
+    image: ghcr.io/thewasabibg/gather-umbrel-temp:0.9.12@sha256:7bfc44e2d5e95bf96661db075097b5af4cd9210420473166b23e598b0f8d8436
+    network_mode: host
+    restart: on-failure
+    stop_grace_period: 20m
+    environment:
+      TZ: Etc/UTC
+    volumes:
+      - ${APP_DATA_DIR}/data:/data

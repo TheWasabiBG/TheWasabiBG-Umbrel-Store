@@ -1,0 +1,31 @@
+manifestVersion: 1
+id: wasabi-gather
+category: gaming
+name: Gather
+version: "0.9.12"
+tagline: Game servers with a web panel
+icon: data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNi41IiBmaWxsPSIjNUVFMEI1Ii8+PGcgZmlsbD0iIzA2MjgxRCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMi42Ii8+PGNpcmNsZSBjeD0iMTIiIGN5PSI3IiByPSIxLjciLz48Y2lyY2xlIGN4PSIxNi4zMyIgY3k9IjkuNSIgcj0iMS43Ii8+PGNpcmNsZSBjeD0iMTYuMzMiIGN5PSIxNC41IiByPSIxLjciLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE3IiByPSIxLjciLz48Y2lyY2xlIGN4PSI3LjY3IiBjeT0iMTQuNSIgcj0iMS43Ii8+PGNpcmNsZSBjeD0iNy42NyIgY3k9IjkuNSIgcj0iMS43Ii8+PGcgb3BhY2l0eT0iMC41NSI+PGNpcmNsZSBjeD0iMTYiIGN5PSI1LjA3IiByPSIxIi8+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMiIgcj0iMSIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iMTguOTMiIHI9IjEiLz48Y2lyY2xlIGN4PSI4IiBjeT0iMTguOTMiIHI9IjEiLz48Y2lyY2xlIGN4PSI0IiBjeT0iMTIiIHI9IjEiLz48Y2lyY2xlIGN4PSI4IiBjeT0iNS4wNyIgcj0iMSIvPjwvZz48L2c+PC9zdmc+
+description: >-
+  Run Minecraft, Terraria, Valheim, Palworld, ARK, Project Zomboid and other game servers on your Umbrel,
+  and manage them from a web panel: start and stop, console, players, mods, backups and schedules.
+
+
+  The first time you open Gather it asks for a setup code. Find it in the app's log
+  (Umbrel → Gather → ⋯ → Troubleshoot) or with: sudo docker logs wasabi-gather_gather_1
+releaseNotes: >-
+  Two-step sign-in, a second place for backups, a backup before every game update, processor, memory and storage
+  limits per server, and safer sign-in behind a proxy: if Remote access shows an unknown proxy, press Trust it.
+  New in 0.9.12: Gather asks before you leave a page with unsaved changes, tidier settings, a new audit log,
+  and icons in the Files tab.
+developer: TheWasabiBG
+website: https://github.com/TheWasabiBG/Gather
+dependencies: []
+repo: https://github.com/TheWasabiBG/Gather
+support: https://github.com/TheWasabiBG/Gather
+port: 7780
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: TheWasabiBG
+submission: https://github.com/TheWasabiBG/Gather
