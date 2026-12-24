@@ -23,12 +23,12 @@ releaseNotes: >-
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
-repo: https://github.com/TheWasabiBG/gather-umbrel-store
-support: https://github.com/TheWasabiBG/gather-umbrel-store/issues
+repo: https://github.com/TheWasabiBG/TheWasabiBG-Umbrel-Store
+support: https://github.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/issues
 port: 7780
 gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
 submitter: TheWasabiBG
-submission: https://github.com/TheWasabiBG/gather-umbrel-store
+submission: https://github.com/TheWasabiBG/TheWasabiBG-Umbrel-Store

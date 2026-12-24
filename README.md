@@ -6,7 +6,7 @@ Apps by [TheWasabiBG](https://github.com/TheWasabiBG) for [Umbrel](https://umbre
 
 1. Open the App Store on your Umbrel.
 2. Choose ⋯, then **Community App Stores**.
-3. Paste `https://github.com/TheWasabiBG/gather-umbrel-store` and choose **Add**.
+3. Paste `https://github.com/TheWasabiBG/TheWasabiBG-Umbrel-Store` and choose **Add**.
 
 ## Apps
 
