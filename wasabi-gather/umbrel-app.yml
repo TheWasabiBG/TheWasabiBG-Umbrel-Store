@@ -2,9 +2,10 @@ manifestVersion: 1
 id: wasabi-gather
 category: gaming
 name: Gather
-version: "0.9.15"
+version: "0.9.15-1"
 tagline: Game servers with a web panel
-icon: data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNi41IiBmaWxsPSIjNUVFMEI1Ii8+PGcgZmlsbD0iIzA2MjgxRCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMi42Ii8+PGNpcmNsZSBjeD0iMTIiIGN5PSI3IiByPSIxLjciLz48Y2lyY2xlIGN4PSIxNi4zMyIgY3k9IjkuNSIgcj0iMS43Ii8+PGNpcmNsZSBjeD0iMTYuMzMiIGN5PSIxNC41IiByPSIxLjciLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE3IiByPSIxLjciLz48Y2lyY2xlIGN4PSI3LjY3IiBjeT0iMTQuNSIgcj0iMS43Ii8+PGNpcmNsZSBjeD0iNy42NyIgY3k9IjkuNSIgcj0iMS43Ii8+PGcgb3BhY2l0eT0iMC41NSI+PGNpcmNsZSBjeD0iMTYiIGN5PSI1LjA3IiByPSIxIi8+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMiIgcj0iMSIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iMTguOTMiIHI9IjEiLz48Y2lyY2xlIGN4PSI4IiBjeT0iMTguOTMiIHI9IjEiLz48Y2lyY2xlIGN4PSI0IiBjeT0iMTIiIHI9IjEiLz48Y2lyY2xlIGN4PSI4IiBjeT0iNS4wNyIgcj0iMSIvPjwvZz48L2c+PC9zdmc+
+# A normal picture on the web: the Umbrel phone app didn't show one written into this file.
+icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-gather/icon.png
 description: >-
   Run Minecraft, Terraria, Valheim, Palworld, ARK, Project Zomboid and other game servers on your Umbrel,
   and manage them from a web panel: start and stop, console, players, mods, backups and schedules.
@@ -17,9 +18,7 @@ description: >-
   Then it asks for a setup code, the first time. Find it in the app's log
   (Umbrel → Gather → ⋯ → Troubleshoot) or with: sudo docker logs wasabi-gather_gather_1
 releaseNotes: >-
-  Gather asks for your key once after this update, and your game servers stay off until you enter it.
-  New in 0.9.15: a new look with two themes, a creative-style item menu and more player buttons for Minecraft Java,
-  search through every mod and plugin, and your own quick commands in the Console.
+  The Gather logo now has its own picture file, so phones can load it. Gather itself is the same 0.9.15.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
