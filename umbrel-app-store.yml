@@ -1,3 +1,4 @@
-# Gather's own Umbrel app store: Umbrel → App Store → ⋯ → Community App Stores → add this repository.
+# TheWasabiBG's Umbrel app store: Umbrel → App Store → ⋯ → Community App Stores → add this repository.
+# Umbrel shows the name as "TheWasabiBG App Store". The id must never change: installed apps are tied to it.
 id: "wasabi"
-name: "Gather"
+name: "TheWasabiBG"
