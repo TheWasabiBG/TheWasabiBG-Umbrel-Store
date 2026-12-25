@@ -2,7 +2,7 @@ manifestVersion: 1
 id: wasabi-gather
 category: gaming
 name: Gather
-version: "0.9.18"
+version: "0.9.19"
 tagline: Game servers with a web panel
 # A normal picture on the web: the Umbrel phone app didn't show one written into this file.
 icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-gather/icon.png
@@ -22,8 +22,8 @@ description: >-
   Gather is an independent app. It isn't made, approved or supported by the makers of the games it runs.
   NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 releaseNotes: >-
-  A server folder copied from another computer, such as a Windows PC, starts on Umbrel now. Gather says the game
-  files for this system are missing and gets them with one button. Your world stays.
+  Servers copied into Gather over SSH no longer fail with Permission denied. Gather takes over the copied files
+  each time it starts, so after this update they can get their game files and start.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
