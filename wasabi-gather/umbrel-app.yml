@@ -2,7 +2,7 @@ manifestVersion: 1
 id: wasabi-gather
 category: gaming
 name: Gather
-version: "0.9.20"
+version: "0.9.21"
 tagline: Game servers with a web panel
 # A normal picture on the web: the Umbrel phone app didn't show one written into this file.
 icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-gather/icon.png
@@ -22,8 +22,8 @@ description: >-
   Gather is an independent app. It isn't made, approved or supported by the makers of the games it runs.
   NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 releaseNotes: >-
-  When Steam can't install a game, Gather now says why, such as a full disk. Before, it only said that the download
-  tool stopped. Gather also replaces that tool by itself when it is damaged.
+  Port forwarding works for servers with an & in their name. Import takes a Gather backup, a whole server or only a
+  world for every game, also from Windows. The Backups tab has a new look. Sons of the Forest has two new settings.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
