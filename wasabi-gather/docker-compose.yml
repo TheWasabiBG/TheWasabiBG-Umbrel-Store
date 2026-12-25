@@ -5,11 +5,13 @@ version: "3.7"
 services:
   gather:
     # Public but locked: made by packaging/umbrel/build.sh. After each upload, pin it here: tag@sha256.
-    image: ghcr.io/thewasabibg/gather-umbrel:0.9.16@sha256:08283449c68e5abd82e6d9ac869de150a366eeaa575c451c890073ece3807f00
+    image: ghcr.io/thewasabibg/gather-umbrel:0.9.17@sha256:d694fec8343456e59f05b30b89291428cf1ae821a8ddcc97c8eea4f60e956ac7
     network_mode: host
     restart: on-failure
     stop_grace_period: 20m
     environment:
       TZ: Etc/UTC
+      # Umbrel adds HTTPS on this port itself. Gather's own on top would lock everyone out.
+      GATHER_HTTPS_IN_FRONT: "1"
     volumes:
       - ${APP_DATA_DIR}/data:/data

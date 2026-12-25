@@ -2,7 +2,7 @@ manifestVersion: 1
 id: wasabi-gather
 category: gaming
 name: Gather
-version: "0.9.16"
+version: "0.9.17"
 tagline: Game servers with a web panel
 # A normal picture on the web: the Umbrel phone app didn't show one written into this file.
 icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-gather/icon.png
@@ -22,9 +22,8 @@ description: >-
   Gather is an independent app. It isn't made, approved or supported by the makers of the games it runs.
   NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 releaseNotes: >-
-  Minecraft Java servers install again. Adoptium, where Gather gets Java, is down after a security incident,
-  so Gather now uses Amazon's free Java when Adoptium doesn't answer. Error messages also no longer blame your
-  internet connection when a download service itself has a problem.
+  Turning on Use HTTPS in Gather no longer locks you out. Umbrel already adds HTTPS, so the switch is greyed out
+  now and says why. If you were locked out, this update brings the page back.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
