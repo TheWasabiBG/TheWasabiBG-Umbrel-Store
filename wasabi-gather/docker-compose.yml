@@ -5,7 +5,7 @@ version: "3.7"
 services:
   gather:
     # Public but locked: made by packaging/umbrel/build.sh. After each upload, pin it here: tag@sha256.
-    image: ghcr.io/thewasabibg/gather-umbrel:0.9.19@sha256:94c1d953e22d5868bc679130f4a2dc84ce1413a751bb35416d582ff0fc5627e1
+    image: ghcr.io/thewasabibg/gather-umbrel:0.9.20@sha256:fe21f034af387855283d10c151ca48b130d5ee712366d0bbb2bfcae8f1f3981c
     network_mode: host
     restart: on-failure
     stop_grace_period: 20m
