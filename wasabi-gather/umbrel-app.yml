@@ -2,7 +2,7 @@ manifestVersion: 1
 id: wasabi-gather
 category: gaming
 name: Gather
-version: "0.9.15-1"
+version: "0.9.16"
 tagline: Game servers with a web panel
 # A normal picture on the web: the Umbrel phone app didn't show one written into this file.
 icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-gather/icon.png
@@ -17,8 +17,14 @@ description: >-
 
   Then it asks for a setup code, the first time. Find it in the app's log
   (Umbrel → Gather → ⋯ → Troubleshoot) or with: sudo docker logs wasabi-gather_gather_1
+
+
+  Gather is an independent app. It isn't made, approved or supported by the makers of the games it runs.
+  NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 releaseNotes: >-
-  The Gather logo now has its own picture file, so phones can load it. Gather itself is the same 0.9.15.
+  Minecraft Java servers install again. Adoptium, where Gather gets Java, is down after a security incident,
+  so Gather now uses Amazon's free Java when Adoptium doesn't answer. Error messages also no longer blame your
+  internet connection when a download service itself has a problem.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
