@@ -2,7 +2,7 @@ manifestVersion: 1
 id: wasabi-gather
 category: gaming
 name: Gather
-version: "0.9.22"
+version: "0.9.23"
 tagline: Game servers with a web panel
 # A normal picture on the web: the Umbrel phone app didn't show one written into this file.
 icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-gather/icon.png
@@ -22,8 +22,8 @@ description: >-
   Gather is an independent app. It isn't made, approved or supported by the makers of the games it runs.
   NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 releaseNotes: >-
-  Port forwarding asks your router for much less, so its UPnP service should not hang when several servers start.
-  If the router does not answer, Gather keeps trying. Quitting Gather closes the ports it opened.
+  Sons of the Forest: "How friends join" says to look in the LAN tab when you play in the same home as the server.
+  On phones the page no longer zooms in when you tap a box or tap quickly.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
