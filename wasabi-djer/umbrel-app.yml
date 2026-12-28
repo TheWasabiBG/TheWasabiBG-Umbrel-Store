@@ -1,0 +1,40 @@
+manifestVersion: 1
+id: wasabi-djer
+category: media
+name: Djer
+version: "1.0.0"
+tagline: Search, listen and download music and videos
+icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-djer/icon.png
+description: >-
+  Paste a link or type a song, listen to it, then save it to your Umbrel. Djer also finds each song's tempo and key, so it is ready to mix.
+
+
+  - Takes videos and whole playlists, or searches YouTube for you.
+
+  - Saves MP4, MP3, WAV or FLAC, in the folders you make.
+
+  - Shows the tempo and key of each song. Both are estimates.
+
+  - Downloads up to three at the same time, and remembers what you already have.
+
+
+  Your songs are in Files, Downloads, Djer. Only download what you own, or what its owner or the law lets you copy.
+
+
+  Djer is free and open source. It was made for Vito.
+releaseNotes: >-
+  The first version for umbrelOS.
+developer: TheWasabiBG
+website: https://github.com/TheWasabiBG/Dj-er
+dependencies: []
+permissions:
+  - STORAGE_DOWNLOADS
+repo: https://github.com/TheWasabiBG/Dj-er
+support: https://github.com/TheWasabiBG/Dj-er/issues
+port: 7790
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: TheWasabiBG
+submission: https://github.com/TheWasabiBG/TheWasabiBG-Umbrel-Store

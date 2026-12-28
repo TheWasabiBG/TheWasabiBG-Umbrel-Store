@@ -1,0 +1,16 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: wasabi-djer_server_1
+      APP_PORT: 8080
+
+  server:
+    image: ghcr.io/thewasabibg/djer:1.0.0@sha256:63b47c3d274a3b9c52b64c515e00e36a44cdb65ddeede2b0d80ec0c3b40bcf78
+    restart: on-failure
+    environment:
+      DJER_DOWNLOADS: /downloads/Djer
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+      - ${UMBREL_ROOT}/data/storage/downloads:/downloads
