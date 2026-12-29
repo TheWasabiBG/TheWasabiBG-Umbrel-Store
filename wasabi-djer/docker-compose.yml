@@ -7,7 +7,7 @@ services:
       APP_PORT: 8080
 
   server:
-    image: ghcr.io/thewasabibg/djer:1.0.0@sha256:63b47c3d274a3b9c52b64c515e00e36a44cdb65ddeede2b0d80ec0c3b40bcf78
+    image: ghcr.io/thewasabibg/djer:1.1.0@sha256:ce887067336b9108b31f927b1beb95c15761dcd6ff9333114ebf8672ef467dba
     restart: on-failure
     environment:
       DJER_DOWNLOADS: /downloads/Djer

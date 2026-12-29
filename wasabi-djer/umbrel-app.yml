@@ -2,7 +2,7 @@ manifestVersion: 1
 id: wasabi-djer
 category: media
 name: Djer
-version: "1.0.0"
+version: "1.1.0"
 tagline: Search, listen and download music and videos
 icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-djer/icon.png
 description: >-
@@ -23,7 +23,11 @@ description: >-
 
   Djer is free and open source. It was made for Vito.
 releaseNotes: >-
-  The first version for umbrelOS.
+  - Listen in a player with the picture, a timeline, pause, and skipping 10 seconds back or forward.
+
+  - A pasted link now waits until you choose Add.
+
+  - Right-click a folder, or use its dots, to rename or delete it. Only an empty folder can be deleted.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG/Dj-er
 dependencies: []
