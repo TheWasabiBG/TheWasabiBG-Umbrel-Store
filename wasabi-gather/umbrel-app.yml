@@ -2,7 +2,7 @@ manifestVersion: 1
 id: wasabi-gather
 category: gaming
 name: Gather
-version: "0.9.24"
+version: "0.9.25"
 tagline: Game servers with a web panel
 # A normal picture on the web: the Umbrel phone app didn't show one written into this file.
 icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-gather/icon.png
@@ -22,11 +22,11 @@ description: >-
   Gather is an independent app. It isn't made, approved or supported by the makers of the games it runs.
   NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 releaseNotes: >-
-  Discord: show your servers in your own Discord, with buttons to start, stop and restart them, and a live console.
-  Open the panel from anywhere, through your own free Cloudflare account.
-  Changes you have not saved stay while you move around, and Save shows them first.
-  Text size, compact spacing, less motion and hidden info texts, in Settings, General, Appearance.
-  Restart no longer leaves a server stopped when the router is slow.
+  New game: Astroneer.
+  Mods tabs for Valheim, 7 Days to Die, Unturned and Minecraft Bedrock.
+  A Schedule tab for messages, commands, restarts and backups that run by themselves.
+  Who is online, kicks, bans and admin lists for many more games, and names for player IDs.
+  A World tab for Don't Starve Together.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
