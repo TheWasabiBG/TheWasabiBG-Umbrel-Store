@@ -2,7 +2,7 @@ manifestVersion: 1
 id: wasabi-gather
 category: gaming
 name: Gather
-version: "0.9.27"
+version: "0.9.28"
 tagline: Game servers with a web panel
 # A normal picture on the web: the Umbrel phone app didn't show one written into this file.
 icon: https://raw.githubusercontent.com/TheWasabiBG/TheWasabiBG-Umbrel-Store/main/wasabi-gather/icon.png
@@ -22,7 +22,7 @@ description: >-
   Gather is an independent app. It isn't made, approved or supported by the makers of the games it runs.
   NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 releaseNotes: >-
-  Import a whole server folder, not only a zip. Steam downloads show how far they are. Minecraft has a clear switch for players without a bought account, and the app looks calmer.
+  Icons everyone knows, such as the gear, the eye and the bin, no longer show their name when you point at them.
 developer: TheWasabiBG
 website: https://github.com/TheWasabiBG
 dependencies: []
